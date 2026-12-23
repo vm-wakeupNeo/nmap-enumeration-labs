@@ -1,0 +1,150 @@
+Script started on 2026-08-16 10:08:37-04:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="77" LINES="28"]
+zsh: corrupt history file /home/kali/.zsh_history
+                                                                             
+
+]0;kali@kali: ~
+[0m[27m[24m[J[32m┌──([1m[32m[34mkali㉿kali[0m[34m[32m)-[[1m[32m[39m~[0m[32m]
+└─[1m[32m[34m$ ip a
+
+1: [1;36mlo: [0m<LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback [1;33m00:00:00:00:00:00[0m brd [1;33m00:00:00:00:00:00[0m
+    inet [1;35m127.0.0.1[0m/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 [1;94m::1[0m/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: [1;36meth0: [0m<BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state [1;32mUP [0mgroup default qlen 1000
+    link/ether [1;33m02:00:00:00:00:01[0m brd [1;33mff:ff:ff:ff:ff:ff[0m
+    inet [1;35m192.168.50.10[0m/24 brd [1;35m192.168.50.255 [0mscope global dynamic noprefixroute eth0
+       valid_lft 86342sec preferred_lft 86342sec
+    inet6 [1;94mfe80::100[0m/64 scope link noprefixroute 
+       valid_lft forever preferred_lft forever
+                                                                             
+
+]0;kali@kali: ~
+
+[0m[27m[24m[J[32m┌──([1m[32m[34mkali㉿kali[0m[34m[32m)-[[1m[32m[39m~[0m[32m]
+└─[1m[32m[34m$ sudo nmap -sn 192.168.50.0/24
+
+[sudo] password for kali: 
+Starting Nmap 7.95 ( https://nmap.org ) at 2026-08-16 10:11 EDT
+Stats: 0:00:00 elapsed; 0 hosts completed (0 up), 255 undergoing ARP Ping Scan
+ARP Ping Scan Timing: About 9.02% done; ETC: 10:11 (0:00:00 remaining)
+Stats: 0:00:00 elapsed; 0 hosts completed (0 up), 255 undergoing ARP Ping Scan
+ARP Ping Scan Timing: About 13.53% done; ETC: 10:11 (0:00:00 remaining)
+Stats: 0:00:00 elapsed; 0 hosts completed (0 up), 255 undergoing ARP Ping Scan
+ARP Ping Scan Timing: About 15.88% done; ETC: 10:11 (0:00:00 remaining)
+Stats: 0:00:24 elapsed; 0 hosts completed (0 up), 255 undergoing ARP Ping Scan
+ARP Ping Scan Timing: About 57.06% done; ETC: 10:12 (0:00:18 remaining)
+Stats: 0:00:26 elapsed; 0 hosts completed (0 up), 255 undergoing ARP Ping Scan
+ARP Ping Scan Timing: About 57.84% done; ETC: 10:12 (0:00:19 remaining)
+Stats: 0:00:34 elapsed; 0 hosts completed (0 up), 255 undergoing ARP Ping Scan
+ARP Ping Scan Timing: About 60.20% done; ETC: 10:12 (0:00:22 remaining)
+Stats: 0:01:00 elapsed; 0 hosts completed (0 up), 255 undergoing ARP Ping Scan
+ARP Ping Scan Timing: About 68.24% done; ETC: 10:13 (0:00:28 remaining)
+Stats: 0:01:28 elapsed; 0 hosts completed (0 up), 255 undergoing ARP Ping Scan
+ARP Ping Scan Timing: About 78.24% done; ETC: 10:13 (0:00:24 remaining)
+Nmap scan report for host-01.station (192.168.50.12)
+Host is up (0.012s latency).
+MAC Address: 02:00:00:00:00:02 (Generic Vendor)
+Nmap scan report for host-02.station (192.168.50.13)
+Host is up (0.012s latency).
+MAC Address: 02:00:00:00:00:03 (Generic Vendor)
+Nmap scan report for host-03.station (192.168.50.14)
+Host is up (0.15s latency).
+MAC Address: 02:00:00:00:00:04 (Unknown)
+Nmap scan report for host-04.station (192.168.50.15)
+Host is up (0.15s latency).
+MAC Address: 02:00:00:00:00:05 (Unknown)
+Nmap scan report for host-03.station (192.168.50.16)
+Host is up (0.00035s latency).
+MAC Address: 02:00:00:00:00:06 (Unknown)
+Nmap scan report for host-05.station (192.168.50.17)
+Host is up (0.22s latency).
+MAC Address: 02:00:00:00:00:07 (Generic Vendor)
+Nmap scan report for host-06.station (192.168.50.18)
+Host is up (0.11s latency).
+MAC Address: 02:00:00:00:00:08 (Generic Vendor)
+Nmap scan report for host-07.station (192.168.50.19)
+Host is up (0.082s latency).
+MAC Address: 02:00:00:00:00:09 (Unknown)
+Nmap scan report for host-08.station (192.168.50.20)
+Host is up (0.065s latency).
+MAC Address: 02:00:00:00:00:0a (Unknown)
+Nmap scan report for 192.168.50.21
+Host is up (3.7s latency).
+MAC Address: 02:00:00:00:00:0b (Unknown)
+Nmap scan report for host-09.station (192.168.50.10)
+Host is up.
+Nmap done: 256 IP addresses (11 hosts up) scanned in 92.73 seconds
+                                                                             
+
+]0;kali@kali: ~
+
+[0m[27m[24m[J[32m┌──([1m[32m[34mkali㉿kali[0m[34m[32m)-[[1m[32m[39m~[0m[32m]
+└─[1m[32m[34m$ sudo nmap -sV 192.168.50.13
+
+Starting Nmap 7.95 ( https://nmap.org ) at 2026-08-16 10:19 EDT
+Nmap scan report for host-02.station (192.168.50.13)
+Host is up (0.0045s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+80/tcp open  http    Embedded WebServer
+MAC Address: 02:00:00:00:00:03 (Generic Vendor)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 7.36 seconds
+                                                                             
+
+]0;kali@kali: ~
+
+[0m[27m[24m[J[32m┌──([1m[32m[34mkali㉿kali[0m[34m[32m)-[[1m[32m[39m~[0m[32m]
+└─[1m[32m[34m$ curl -I http://192.168.50.13
+
+HTTP/1.0 302 Moved Temporarily
+
+[1mServer[0m: Embedded-Webs
+
+[1mDate[0m: Sun Feb 15 04:15:11 1970
+
+[1mSet-Cookie[0m: session=redacted; path=/
+
+[1mPragma[0m: no-cache
+
+[1mCache-Control[0m: no-cache
+
+[1mContent-Type[0m: text/html
+
+[1mLocation[0m: ]8;;http://192.168.50.13/index.html\http://192.168.50.13/index.html
+
+]8;;\
+
+                                                                             
+
+]0;kali@kali: ~
+
+[0m[27m[24m[J[32m┌──([1m[32m[34mkali㉿kali[0m[34m[32m)-[[1m[32m[39m~[0m[32m]
+└─[1m[32m[34m$ sudo nmap -sV -sC 192.168.50.13
+
+Starting Nmap 7.95 ( https://nmap.org ) at 2026-08-16 10:28 EDT
+Nmap scan report for host-02.station (192.168.50.13)
+Host is up (0.0048s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+80/tcp open  http    Embedded WebServer
+|_http-trane-info: Problem with XML parsing of /evox/about
+| http-title: Device-Admin
+|_Requested resource was http://host-02.station/index.html
+MAC Address: 02:00:00:00:00:03 (Generic Vendor)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 15.86 seconds
+                                                                             
+
+]0;kali@kali: ~
+
+[0m[27m[24m[J[32m┌──([1m[32m[34mkali㉿kali[0m[34m[32m)-[[1m[32m[39m~[0m[32m]
+└─[1m[32m[34m$ exit
+
+zsh: corrupt history file /home/kali/.zsh_history
+
+Script done on 2026-08-16 10:33:30-04:00 [COMMAND_EXIT_CODE="0"]
